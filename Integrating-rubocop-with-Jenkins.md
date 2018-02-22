@@ -1,4 +1,4 @@
-####Steps to integrate rubocop (static ruby code analyzer) with Jenkins:  
+#### Steps to integrate rubocop (static ruby code analyzer) with Jenkins:  
 Make sure rubocop and rubocop-checkstyle_formatter gems are part of your bundle (preferrably in a development group)
 
     group :development do
